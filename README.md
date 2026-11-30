@@ -38,7 +38,7 @@ Total: **4,264** lines of code across **44** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,902 · **Forks**: 64 · **Open issues**: 93 · **Contributors**: 10
+- **Stars**: 2,903 · **Forks**: 64 · **Open issues**: 93 · **Contributors**: 10
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **4,264** lines of code across **44** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 1 | 1 | 0 | 2 | 0 | 0 |
-| last60d | 2026-09-30 | 3 | 1 | 0 | 3 | 0 | 15 |
-| 90d | 2026-08-31 | 5 | 2 | 0 | 4 | 0 | 23 |
-| last180d | 2026-06-02 | 5 | 2 | 0 | 5 | 1 | 26 |
-| 360d | 2025-12-04 | 7 | 5 | 0 | 12 | 1 | 43 |
-| last720d | 2024-12-09 | 15 | 13 | 0 | 24 | 6 | 118 |
+| 30d | 2026-10-31 | 1 | 1 | 0 | 1 | 0 | 0 |
+| last60d | 2026-10-01 | 3 | 1 | 0 | 3 | 0 | 0 |
+| 90d | 2026-09-01 | 5 | 2 | 0 | 4 | 0 | 0 |
+| last180d | 2026-06-03 | 5 | 2 | 0 | 5 | 1 | 0 |
+| 360d | 2025-12-05 | 7 | 5 | 0 | 12 | 1 | 0 |
+| last720d | 2024-12-10 | 15 | 13 | 0 | 24 | 6 | 118 |
 
 ## Release assets
 
@@ -72,6 +72,22 @@ Total: **4,264** lines of code across **44** files in the top 5 languages.
 | [dysk_3.8.2.zip](https://github.com/canop/dysk/releases/download/v3.8.2/dysk_3.8.2.zip) | 11.8 MiB | `other` |
 | [sha256sums](https://github.com/canop/dysk/releases/download/v3.8.2/sha256sums) | 1.2 KiB | `other` |
 
+## Distribution status
+
+Reported by **67** distros on [repology.org](https://repology.org/project/dysk). **20** are ✅ on the latest upstream release, **45** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `3.6.1` | ⚠️ outdated |
+| Debian 14 | `3.6.1` | ⚠️ outdated |
+| Debian 13 | `2.10.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `3.6.0` | ⚠️ outdated |
+| Arch | `3.8.0` | ⚠️ outdated |
+| Homebrew | `HEAD` | 🔄 rolling |
+| Nix unstable | `3.8.2` | ✅ latest |
+| Alpine edge | `3.8.2` | ✅ latest |
+| openSUSE Tumbleweed | `3.8.2` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for dysk lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `dysk` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -81,4 +97,4 @@ Install metadata for dysk lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:22:44Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T08:05:40Z._
