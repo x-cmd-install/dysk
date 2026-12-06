@@ -14,13 +14,13 @@ x install dysk
 
 ## Code insight
 
-Total: **4,264** lines of code across **44** files in the top 5 languages.
+Total: **4,366** lines of code across **44** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Rust | 2,565 | 29 | 120 | 19 |
+| Css | 661 | 10 | 31 | 1 |
 | Sh | 624 | 208 | 94 | 11 |
-| Css | 559 | 9 | 29 | 1 |
 | Svg | 387 | 6 | 13 | 9 |
 | Toml | 129 | 21 | 20 | 4 |
 
@@ -33,27 +33,27 @@ Total: **4,264** lines of code across **44** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v3.8.2` (2026-11-02)
-- **Last commit**: 2026-11-02
+- **Last commit**: 2026-12-05
 - **Assets in release**: 12
 
 ## Popularity
 
-- **Stars**: 2,906 · **Forks**: 64 · **Open issues**: 93 · **Contributors**: 10
+- **Stars**: 2,907 · **Forks**: 64 · **Open issues**: 93 · **Contributors**: 10
 
 ## Totals (cumulative)
 
-- **Releases**: 52 · **Merged PRs**: 27 · **Open PRs**: 0 · **Closed issues**: 77 · **Open issues**: 16 · **Commits**: 276
+- **Releases**: 52 · **Merged PRs**: 27 · **Open PRs**: 0 · **Closed issues**: 77 · **Open issues**: 16 · **Commits**: 277
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 0 | 0 | 1 | 0 | 0 |
-| last60d | 2026-10-06 | 3 | 1 | 0 | 3 | 0 | 15 |
-| 90d | 2026-09-06 | 5 | 2 | 0 | 4 | 0 | 23 |
-| last180d | 2026-06-08 | 5 | 2 | 0 | 5 | 1 | 26 |
-| 360d | 2025-12-10 | 7 | 5 | 0 | 12 | 1 | 43 |
-| last720d | 2024-12-15 | 15 | 13 | 0 | 24 | 6 | 118 |
+| 30d | 2026-11-06 | 0 | 0 | 0 | 1 | 0 | 1 |
+| last60d | 2026-10-07 | 3 | 1 | 0 | 3 | 0 | 16 |
+| 90d | 2026-09-07 | 5 | 2 | 0 | 4 | 0 | 20 |
+| last180d | 2026-06-09 | 5 | 2 | 0 | 5 | 1 | 27 |
+| 360d | 2025-12-11 | 7 | 5 | 0 | 12 | 1 | 43 |
+| last720d | 2024-12-16 | 15 | 13 | 0 | 24 | 6 | 119 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for dysk lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:50:27Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:37:08Z._
