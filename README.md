@@ -48,12 +48,12 @@ Total: **4,366** lines of code across **44** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 0 | 0 | 1 | 0 | 1 |
-| last60d | 2026-10-07 | 3 | 1 | 0 | 3 | 0 | 16 |
-| 90d | 2026-09-07 | 5 | 2 | 0 | 4 | 0 | 20 |
-| last180d | 2026-06-09 | 5 | 2 | 0 | 5 | 1 | 27 |
-| 360d | 2025-12-11 | 7 | 5 | 0 | 12 | 1 | 43 |
-| last720d | 2024-12-16 | 15 | 13 | 0 | 24 | 6 | 119 |
+| 30d | 2026-11-08 | 0 | 0 | 0 | 1 | 0 | 1 |
+| last60d | 2026-10-09 | 3 | 1 | 0 | 3 | 0 | 16 |
+| 90d | 2026-09-09 | 5 | 2 | 0 | 4 | 0 | 20 |
+| last180d | 2026-06-11 | 5 | 2 | 0 | 5 | 1 | 27 |
+| 360d | 2025-12-13 | 7 | 5 | 0 | 12 | 1 | 43 |
+| last720d | 2024-12-18 | 15 | 13 | 0 | 24 | 6 | 119 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for dysk lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:37:08Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:02:30Z._
