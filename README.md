@@ -38,22 +38,22 @@ Total: **4,366** lines of code across **44** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,914 · **Forks**: 64 · **Open issues**: 93 · **Contributors**: 10
+- **Stars**: 2,917 · **Forks**: 63 · **Open issues**: 94 · **Contributors**: 10
 
 ## Totals (cumulative)
 
-- **Releases**: 52 · **Merged PRs**: 27 · **Open PRs**: 0 · **Closed issues**: 78 · **Open issues**: 15 · **Commits**: 278
+- **Releases**: 52 · **Merged PRs**: 27 · **Open PRs**: 0 · **Closed issues**: 79 · **Open issues**: 15 · **Commits**: 278
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 0 | 0 | 0 | 0 | 2 |
-| last60d | 2026-10-25 | 1 | 1 | 0 | 2 | 0 | 10 |
-| 90d | 2026-09-25 | 4 | 1 | 0 | 4 | 0 | 18 |
-| last180d | 2026-06-27 | 5 | 2 | 0 | 5 | 1 | 28 |
-| 360d | 2025-12-29 | 6 | 4 | 0 | 9 | 1 | 37 |
-| last720d | 2025-01-03 | 14 | 12 | 0 | 24 | 5 | 113 |
+| 30d | 2026-11-26 | 0 | 0 | 0 | 1 | 0 | 2 |
+| last60d | 2026-10-27 | 1 | 1 | 0 | 3 | 0 | 10 |
+| 90d | 2026-09-27 | 4 | 1 | 0 | 5 | 0 | 18 |
+| last180d | 2026-06-29 | 5 | 2 | 0 | 6 | 1 | 28 |
+| 360d | 2025-12-31 | 6 | 4 | 0 | 10 | 1 | 37 |
+| last720d | 2025-01-05 | 14 | 12 | 0 | 24 | 5 | 113 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for dysk lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:02:21Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T05:50:20Z._
