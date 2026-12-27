@@ -14,15 +14,15 @@ x install dysk
 
 ## Code insight
 
-Total: **4,366** lines of code across **44** files in the top 5 languages.
+Total: **5,089** lines of code across **46** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Rust | 2,565 | 29 | 120 | 19 |
-| Css | 661 | 10 | 31 | 1 |
+| Css | 985 | 20 | 46 | 4 |
 | Sh | 624 | 208 | 94 | 11 |
-| Svg | 387 | 6 | 13 | 9 |
-| Toml | 129 | 21 | 20 | 4 |
+| JavaScript | 452 | 40 | 36 | 2 |
+| Svg | 334 | 2 | 2 | 10 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **4,366** lines of code across **44** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v3.8.2` (2026-11-02)
-- **Last commit**: 2026-12-12
+- **Last commit**: 2026-12-25
 - **Assets in release**: 12
 
 ## Popularity
 
-- **Stars**: 2,917 · **Forks**: 63 · **Open issues**: 94 · **Contributors**: 10
+- **Stars**: 2,918 · **Forks**: 63 · **Open issues**: 94 · **Contributors**: 10
 
 ## Totals (cumulative)
 
-- **Releases**: 52 · **Merged PRs**: 27 · **Open PRs**: 0 · **Closed issues**: 79 · **Open issues**: 15 · **Commits**: 278
+- **Releases**: 52 · **Merged PRs**: 27 · **Open PRs**: 0 · **Closed issues**: 79 · **Open issues**: 15 · **Commits**: 279
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 0 | 0 | 1 | 0 | 2 |
-| last60d | 2026-10-27 | 1 | 1 | 0 | 3 | 0 | 10 |
-| 90d | 2026-09-27 | 4 | 1 | 0 | 5 | 0 | 18 |
-| last180d | 2026-06-29 | 5 | 2 | 0 | 6 | 1 | 28 |
-| 360d | 2025-12-31 | 6 | 4 | 0 | 10 | 1 | 37 |
-| last720d | 2025-01-05 | 14 | 12 | 0 | 24 | 5 | 113 |
+| 30d | 2026-11-27 | 0 | 0 | 0 | 1 | 0 | 3 |
+| last60d | 2026-10-28 | 1 | 1 | 0 | 3 | 0 | 11 |
+| 90d | 2026-09-28 | 3 | 1 | 0 | 5 | 0 | 19 |
+| last180d | 2026-06-30 | 5 | 2 | 0 | 6 | 1 | 29 |
+| 360d | 2026-01-01 | 6 | 4 | 0 | 10 | 1 | 38 |
+| last720d | 2025-01-06 | 14 | 12 | 0 | 24 | 5 | 114 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for dysk lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T05:50:20Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T05:35:32Z._
